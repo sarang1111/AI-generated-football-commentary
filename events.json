@@ -1,0 +1,8 @@
+[
+  {"time": "12'", "team": "Argentina", "player": "Messi", "action": "dribbles past 2 defenders"},
+  {"time": "13'", "team": "Argentina", "player": "Messi", "action": "through pass to Alvarez"},
+  {"time": "14'", "team": "Argentina", "player": "Alvarez", "action": "scores a powerful goal"},
+  {"time": "30'", "team": "France", "player": "Mbappe", "action": "takes a long range shot but misses"},
+  {"time": "55'", "team": "France", "player": "Griezmann", "action": "delivers a perfect cross into the box"},
+  {"time": "56'", "team": "France", "player": "Giroud", "action": "heads the ball but it's saved by the goalkeeper"}
+]
